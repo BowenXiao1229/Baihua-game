@@ -45,5 +45,8 @@
 
 当前游戏首页并列显示模式选择、账号、排行榜、好友和好友对决。死亡结算时自动记录个人最佳成绩；暂停菜单也能进入网站功能。`index.html` 和 `social.js` 是客户端源文件；运行 `cd website` 后的 `npm run dev` 或 `npm run build` 会自动同步到 `website/public/`。完整部署步骤见 [DEPLOYMENT.md](DEPLOYMENT.md)。
 
-## 版权说明
-自用项目。单机版无需第三方运行依赖；网站端依赖见 `website/package.json`。
+## 版权与许可说明
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
+本项目基于 [MIT + NO CLAUDE License (`MITNC-1.0`)](./LICENSE)（源码可用许可）发布。单机版无需第三方运行依赖；网站端依赖见 `website/package.json`。
